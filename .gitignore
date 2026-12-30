@@ -59,3 +59,9 @@ pids
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Frontend and nested application generated files
+**/node_modules/
+**/.next/
+**/dist/
+**/*.tsbuildinfo
